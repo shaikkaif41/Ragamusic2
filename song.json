@@ -1,0 +1,289 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "title": "Kesariya",
+      "artist": "Arijit Singh",
+      "album": "Brahmastra",
+      "genre": "Bollywood",
+      "duration": 268,
+      "cover": 0,
+      "trending": true,
+      "featured": false
+    },
+    {
+      "id": 2,
+      "title": "Raataan Lambiyan",
+      "artist": "Jubin Nautiyal",
+      "album": "Shershaah",
+      "genre": "Bollywood",
+      "duration": 234,
+      "cover": 1,
+      "trending": true,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Tum Hi Ho",
+      "artist": "Arijit Singh",
+      "album": "Aashiqui 2",
+      "genre": "Romantic",
+      "duration": 261,
+      "cover": 2,
+      "trending": false,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Chaiyya Chaiyya",
+      "artist": "Sukhwinder Singh",
+      "album": "Dil Se",
+      "genre": "Classic",
+      "duration": 302,
+      "cover": 3,
+      "trending": false,
+      "featured": true
+    },
+    {
+      "id": 5,
+      "title": "Jai Ho",
+      "artist": "A.R. Rahman",
+      "album": "Slumdog Millionaire",
+      "genre": "Devotional",
+      "duration": 319,
+      "cover": 4,
+      "trending": true,
+      "featured": true
+    },
+    {
+      "id": 6,
+      "title": "Dilbar Dilbar",
+      "artist": "Neha Kakkar",
+      "album": "Satyameva Jayate",
+      "genre": "Party",
+      "duration": 198,
+      "cover": 5,
+      "trending": true,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Kala Chashma",
+      "artist": "Badshah",
+      "album": "Baar Baar Dekho",
+      "genre": "Party",
+      "duration": 213,
+      "cover": 6,
+      "trending": true,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Ek Dil Ek Jaan",
+      "artist": "Shreya Ghoshal",
+      "album": "Padmaavat",
+      "genre": "Romantic",
+      "duration": 247,
+      "cover": 7,
+      "trending": false,
+      "featured": true
+    },
+    {
+      "id": 9,
+      "title": "Rang De Basanti",
+      "artist": "A.R. Rahman",
+      "album": "Rang De Basanti",
+      "genre": "Patriotic",
+      "duration": 335,
+      "cover": 8,
+      "trending": false,
+      "featured": false
+    },
+    {
+      "id": 10,
+      "title": "Galliyan",
+      "artist": "Ankit Tiwari",
+      "album": "Ek Villain",
+      "genre": "Romantic",
+      "duration": 252,
+      "cover": 9,
+      "trending": false,
+      "featured": true
+    },
+    {
+      "id": 11,
+      "title": "Manma Emotion",
+      "artist": "Antara Mitra",
+      "album": "Dilwale",
+      "genre": "Dance",
+      "duration": 223,
+      "cover": 10,
+      "trending": true,
+      "featured": false
+    },
+    {
+      "id": 12,
+      "title": "Naatu Naatu",
+      "artist": "Rahul Sipligunj",
+      "album": "RRR",
+      "genre": "Folk",
+      "duration": 279,
+      "cover": 11,
+      "trending": true,
+      "featured": true
+    },
+    {
+      "id": 13,
+      "title": "Srivalli",
+      "artist": "Sid Sriram",
+      "album": "Pushpa",
+      "genre": "Folk",
+      "duration": 244,
+      "cover": 0,
+      "trending": true,
+      "featured": false
+    },
+    {
+      "id": 14,
+      "title": "Butta Bomma",
+      "artist": "Armaan Malik",
+      "album": "Ala Vaikunthapurramuloo",
+      "genre": "Folk",
+      "duration": 231,
+      "cover": 1,
+      "trending": false,
+      "featured": false
+    },
+    {
+      "id": 15,
+      "title": "Superstar",
+      "artist": "Shreya Ghoshal",
+      "album": "Student of the Year",
+      "genre": "Dance",
+      "duration": 218,
+      "cover": 2,
+      "trending": false,
+      "featured": false
+    },
+    {
+      "id": 16,
+      "title": "Deva Deva",
+      "artist": "Arijit Singh",
+      "album": "Brahmastra",
+      "genre": "Devotional",
+      "duration": 256,
+      "cover": 3,
+      "trending": true,
+      "featured": true
+    },
+    {
+      "id": 17,
+      "title": "Senorita",
+      "artist": "Mohit Chauhan",
+      "album": "Zindagi Na Milegi Dobara",
+      "genre": "Romantic",
+      "duration": 241,
+      "cover": 4,
+      "trending": false,
+      "featured": false
+    },
+    {
+      "id": 18,
+      "title": "Ghungroo",
+      "artist": "Arijit Singh",
+      "album": "War",
+      "genre": "Dance",
+      "duration": 263,
+      "cover": 5,
+      "trending": true,
+      "featured": true
+    },
+    {
+      "id": 19,
+      "title": "Ae Dil Hai Mushkil",
+      "artist": "Arijit Singh",
+      "album": "Ae Dil Hai Mushkil",
+      "genre": "Romantic",
+      "duration": 289,
+      "cover": 6,
+      "trending": false,
+      "featured": false
+    },
+    {
+      "id": 20,
+      "title": "Besharam Rang",
+      "artist": "Shilpa Rao",
+      "album": "Pathaan",
+      "genre": "Party",
+      "duration": 207,
+      "cover": 7,
+      "trending": true,
+      "featured": true
+    }
+  ],
+
+  "playlists": [
+    {
+      "id": "pl-1",
+      "name": "Bollywood Hits",
+      "description": "Top Bollywood bangers of the decade",
+      "cover": 4,
+      "songs": [1, 2, 3, 6, 7, 18, 19, 20]
+    },
+    {
+      "id": "pl-2",
+      "name": "AR Rahman Classics",
+      "description": "Timeless hits by the maestro",
+      "cover": 8,
+      "songs": [4, 5, 9, 12]
+    },
+    {
+      "id": "pl-3",
+      "name": "Romantic Vibes",
+      "description": "Songs for every mood",
+      "cover": 1,
+      "songs": [3, 8, 10, 17, 19]
+    },
+    {
+      "id": "pl-4",
+      "name": "Party Starters",
+      "description": "Turn up the volume!",
+      "cover": 6,
+      "songs": [6, 7, 11, 15, 20]
+    },
+    {
+      "id": "pl-5",
+      "name": "South Beats",
+      "description": "Best of Telugu & Tamil cinema",
+      "cover": 11,
+      "songs": [12, 13, 14]
+    },
+    {
+      "id": "pl-6",
+      "name": "Arijit Singh Best",
+      "description": "Soulful voice, every time",
+      "cover": 0,
+      "songs": [1, 3, 10, 16, 18, 19]
+    }
+  ],
+
+  "categories": [
+    { "id": "cat-1", "name": "Bollywood",  "color": 0 },
+    { "id": "cat-2", "name": "Romantic",   "color": 1 },
+    { "id": "cat-3", "name": "Party",      "color": 2 },
+    { "id": "cat-4", "name": "Folk",       "color": 3 },
+    { "id": "cat-5", "name": "Devotional", "color": 4 },
+    { "id": "cat-6", "name": "Classic",    "color": 5 },
+    { "id": "cat-7", "name": "Dance",      "color": 6 },
+    { "id": "cat-8", "name": "Patriotic",  "color": 7 }
+  ],
+
+  "artists": [
+    { "id": "ar-1", "name": "Arijit Singh",     "cover": 0, "genre": "Bollywood" },
+    { "id": "ar-2", "name": "A.R. Rahman",       "cover": 4, "genre": "Composer" },
+    { "id": "ar-3", "name": "Shreya Ghoshal",    "cover": 1, "genre": "Playback" },
+    { "id": "ar-4", "name": "Neha Kakkar",       "cover": 5, "genre": "Pop" },
+    { "id": "ar-5", "name": "Badshah",            "cover": 6, "genre": "Hip-Hop" },
+    { "id": "ar-6", "name": "Sid Sriram",         "cover": 11,"genre": "Carnatic Fusion" }
+  ]
+}

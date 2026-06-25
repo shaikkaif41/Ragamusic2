@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raagify – Stream Indian Music</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Phosphor Icons CDN -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+
+    <!-- Logo -->
+    <div class="logo">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="18" fill="url(#logoGrad)"/>
+        <ellipse cx="18" cy="18" rx="6" ry="10" stroke="#fff" stroke-width="2" fill="none"/>
+        <line x1="12" y1="18" x2="24" y2="18" stroke="#fff" stroke-width="2"/>
+        <circle cx="18" cy="18" r="2.5" fill="#fff"/>
+        <defs>
+          <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36">
+            <stop offset="0%" stop-color="#FF6B35"/>
+            <stop offset="100%" stop-color="#E91E8C"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="logo-text">Raagify</span>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="nav-links">
+      <a href="#" class="nav-item active" data-page="home">
+        <i class="ph-bold ph-house"></i><span>Home</span>
+      </a>
+      <a href="#" class="nav-item" data-page="search">
+        <i class="ph-bold ph-magnifying-glass"></i><span>Search</span>
+      </a>
+      <a href="#" class="nav-item" data-page="library">
+        <i class="ph-bold ph-music-notes-simple"></i><span>Library</span>
+      </a>
+    </nav>
+
+    <!-- Playlists Section -->
+    <div class="sidebar-playlists">
+      <div class="playlist-header">
+        <span>Playlists</span>
+        <button class="btn-icon" id="createPlaylistBtn" title="New Playlist">
+          <i class="ph-bold ph-plus"></i>
+        </button>
+      </div>
+      <ul class="playlist-list" id="playlistList">
+        <!-- Injected by JS -->
+      </ul>
+    </div>
+
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="topbar-nav">
+        <button class="btn-icon" id="backBtn"><i class="ph-bold ph-caret-left"></i></button>
+        <button class="btn-icon" id="fwdBtn"><i class="ph-bold ph-caret-right"></i></button>
+      </div>
+      <div class="topbar-search" id="topbarSearch">
+        <i class="ph ph-magnifying-glass"></i>
+        <input type="text" id="globalSearch" placeholder="Search songs, artists, albums…" />
+      </div>
+      <div class="topbar-user">
+        <div class="avatar">R</div>
+      </div>
+      <!-- Mobile hamburger -->
+      <button class="hamburger" id="hamburger">
+        <i class="ph-bold ph-list"></i>
+      </button>
+    </header>
+
+    <!-- PAGE: HOME -->
+    <section class="page active" id="page-home">
+      <div class="greeting" id="greeting"></div>
+
+      <div class="section-block">
+        <h2 class="section-title">Recently Played</h2>
+        <div class="card-grid" id="recentlyPlayed"></div>
+      </div>
+
+      <div class="section-block">
+        <h2 class="section-title">Featured Playlists</h2>
+        <div class="card-grid" id="featuredPlaylists"></div>
+      </div>
+
+      <div class="section-block">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="track-list" id="trendingTracks"></div>
+      </div>
+    </section>
+
+    <!-- PAGE: SEARCH -->
+    <section class="page" id="page-search">
+      <h1 class="page-heading">Search</h1>
+      <div class="search-bar-wrap">
+        <i class="ph ph-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="What do you want to listen to?" />
+      </div>
+      <div class="section-block" id="searchResults">
+        <h2 class="section-title">Browse Categories</h2>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- PAGE: LIBRARY -->
+    <section class="page" id="page-library">
+      <h1 class="page-heading">Your Library</h1>
+      <div class="library-tabs">
+        <button class="tab-btn active" data-tab="playlists">Playlists</button>
+        <button class="tab-btn" data-tab="liked">Liked Songs</button>
+        <button class="tab-btn" data-tab="artists">Artists</button>
+      </div>
+      <div class="tab-content active" id="tab-playlists">
+        <div class="track-list" id="libraryPlaylists"></div>
+      </div>
+      <div class="tab-content" id="tab-liked">
+        <div class="track-list" id="likedSongsList"></div>
+      </div>
+      <div class="tab-content" id="tab-artists">
+        <div class="card-grid" id="artistsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PAGE: PLAYLIST -->
+    <section class="page" id="page-playlist">
+      <div class="playlist-hero" id="playlistHero"></div>
+      <div class="track-list" id="playlistTracks"></div>
+    </section>
+
+  </main>
+
+  <!-- ===== PLAYER BAR ===== -->
+  <footer class="player-bar" id="playerBar">
+
+    <!-- Track Info -->
+    <div class="player-track">
+      <div class="player-cover" id="playerCover"></div>
+      <div class="player-meta">
+        <div class="player-title" id="playerTitle">No track playing</div>
+        <div class="player-artist" id="playerArtist">—</div>
+      </div>
+      <button class="btn-icon like-btn" id="likeBtn" title="Like">
+        <i class="ph ph-heart"></i>
+      </button>
+    </div>
+
+    <!-- Controls -->
+    <div class="player-controls">
+      <div class="ctrl-buttons">
+        <button class="btn-icon" id="shuffleBtn" title="Shuffle">
+          <i class="ph ph-shuffle"></i>
+        </button>
+        <button class="btn-icon" id="prevBtn" title="Previous">
+          <i class="ph-bold ph-skip-back"></i>
+        </button>
+        <button class="btn-icon play-pause-btn" id="playPauseBtn" title="Play/Pause">
+          <i class="ph-bold ph-play"></i>
+        </button>
+        <button class="btn-icon" id="nextBtn" title="Next">
+          <i class="ph-bold ph-skip-forward"></i>
+        </button>
+        <button class="btn-icon" id="repeatBtn" title="Repeat">
+          <i class="ph ph-repeat"></i>
+        </button>
+      </div>
+      <div class="progress-wrap">
+        <span class="time" id="currentTime">0:00</span>
+        <div class="progress-bar" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+          <div class="progress-thumb" id="progressThumb"></div>
+        </div>
+        <span class="time" id="totalTime">0:00</span>
+      </div>
+    </div>
+
+    <!-- Volume -->
+    <div class="player-volume">
+      <button class="btn-icon" id="muteBtn">
+        <i class="ph ph-speaker-high"></i>
+      </button>
+      <div class="volume-bar" id="volumeBar">
+        <div class="volume-fill" id="volumeFill" style="width:70%"></div>
+        <div class="volume-thumb" id="volumeThumb" style="left:70%"></div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- ===== CREATE PLAYLIST MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="createPlaylistModal">
+      <h2>Create Playlist</h2>
+      <input type="text" id="playlistNameInput" placeholder="Playlist name" maxlength="40" />
+      <div class="modal-actions">
+        <button class="btn-secondary" id="cancelPlaylist">Cancel</button>
+        <button class="btn-primary" id="confirmPlaylist">Create</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="data/songs.json" type="application/json" id="songsData"></script>
+  <script src="script.js"></script>
+</body>
+</html>
